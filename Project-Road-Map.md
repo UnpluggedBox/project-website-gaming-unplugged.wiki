@@ -10,7 +10,16 @@ Welcome to the Unplugged Games Website wiki!
 * Created Review page
 
 
-**Planned for v0.2:**
-1. Create Staff page
-2. Create News page
+**v0.2:**
+1. Created Staff page
+2. Created News page
 3. Login & Register pop up
+
+**v0.2.1:**
+1. Added Jumbotron in review.html
+2. Added Cards in news.html
+
+**v0.3:**
+
+1. Added a News List page
+2. Added a Reviews List Page
