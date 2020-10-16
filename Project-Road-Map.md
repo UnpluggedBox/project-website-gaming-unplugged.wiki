@@ -11,15 +11,22 @@ Welcome to the Unplugged Games Website wiki!
 
 
 **v0.2:**
-1. Created Staff page
-2. Created News page
-3. Login & Register pop up
+* Created Staff page
+* Created News page
+* Login & Register pop up
 
 **v0.2.1:**
-1. Added Jumbotron in review.html
-2. Added Cards in news.html
+* Added Jumbotron in review.html
+* Added Cards in news.html
 
 **v0.3:**
 
-1. Added a News List page
-2. Added a Reviews List Page
+* Added a News List page
+* Added a Reviews List Page
+
+**v0.4:**
+
+* Created a Registration Page
+* Created a Games page with a search function
+* Changed the whole site except the first homepage to look like as if a user is logged in
+* Minor typo bug fixes from older versions
