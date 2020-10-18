@@ -30,3 +30,11 @@ Welcome to the Unplugged Games Website wiki!
 * Created a Games page with a search function
 * Changed the whole site except the first homepage to look like as if a user is logged in
 * Minor typo bug fixes from older versions
+
+**v0.5:**
+* Created a User profile page
+* Added an Edit Profile feature in the User Profile page
+* Replaced Welcome with a link to the User Profile page
+
+**v0.5.1:**
+* Minor changes to News List page
