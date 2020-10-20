@@ -40,6 +40,6 @@ Welcome to the Unplugged Games Website wiki!
 * Minor changes to News List page
 
 **v0.5.2:**
-* Replaced top right Log Out with Back
+* Replaced top right Log Out in User/Profile page with Back
 * Replaced some texts' colors
 * Removed some unnecessary code
