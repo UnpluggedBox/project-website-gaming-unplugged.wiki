@@ -38,3 +38,8 @@ Welcome to the Unplugged Games Website wiki!
 
 **v0.5.1:**
 * Minor changes to News List page
+
+**v0.5.2:**
+* Replaced top right Log Out with Back
+* Replaced some texts' colors
+* Removed some unnecessary code
